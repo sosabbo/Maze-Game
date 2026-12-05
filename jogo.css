@@ -1,132 +1,96 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
 
-html, body {
-    width: 100vw;
-    height: 100vh;
-    position: fixed;
-    padding: 0;
-    margin: 0;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background-color: #fff;
-    font-family: 'Poppins', sans-serif;
+#overlayEE {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 998;
 }
 
-#view {
-    margin-top: 30px;
+#ee {
+  display: none;
+  color: #fff4db;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  max-width: 92vw;
+  padding: 20px;
+  background: #0b566f;
+  border-radius: 16px;
+  z-index: 999;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+#fecharEE {
+  position: absolute;
+  color: #fff4db;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#menu {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#ee input,
+#ee select {
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.3);
+  height: 40px;
+  width: 130px;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+}
+
+#ee input:hover,
+#ee select:hover {
+  background: rgba(0, 0, 0, 0.7);
 }
 
 #mazeContainer {
-    top: 15px;
-    opacity: 0;
-    display: inline-block;
-    margin: auto;
-    border-radius: 10px;
+  opacity: 0;
 }
-#mazeContainer #mazeCanvas {
-    margin: 0;
-    display: block;
-    border: solid 2px black;
-    height: 400px;
-}
-input, select {
-    cursor: pointer;
-    background-color: rgba(0, 0, 0, 0.30);
-    height: 45px;
-    width: 150px;
-    padding: 10px;
-    border: none;
-    border-radius: 5px;
-    color: white;
-    display: inline-block;
-    font-size: 15px;
-    text-align: center;
-    text-decoration: none;
-    appearance: none;
-}
-input:hover, select:hover {
-	background-color: rgba(0, 0, 0, 0.70);
-}
-input:active, select:active {
-	background-color: black;
-}
-input:focus, select:focus {
-	outline: none;
-}
-.custom-select {
-	display: inline-block;
-}
-.custom-select select {
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    appearance: none;
-    background-repeat: no-repeat;
-    background-position: 125px center;
-}
-#Message-Container {
-    visibility: hidden;
-    color: white;
-    display: block;
-    width: 100vw;
-    height: 100vh;
-    position: fixed;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
-    background-color: rgba(0, 0, 0, 0.30);
-    z-index: 1;
-}
-#Message-Container #message {
-    width: 300px;
-    height: 300px;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    margin-left: -150px;
-    margin-top: -150px;
-}
-#page {
-	text-align: center;
-	height: auto;
-	width: auto;
-	margin: auto;
-}
-#page #menu {
-    margin: auto;
-    padding: 10px;
-    height: 65px;
-    box-sizing: border-box;
-}
-#page #menu h1 {
-    margin: 0;
-    margin-bottom: 10px;
-    font-weight: 600;
-    font-size: 3.2rem;
-}
-#page #view {
-    position: absolute;
-    top: 65px;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    width: 100%;
-    height: auto;
-}
-.border {
-    border: 10px black solid;
-    border-radius: 10px;
+
+#mazeCanvas {
+  display: block;
+  border: 2px solid #fff4db;
+  border-radius: 8px;
+  width: 320px;
+  height: 320px;
 }
 
 #instructions {
-    margin-top: 425px;
+  margin-top: 12px;
+  margin-bottom: 0;
+  font-size: 14px;
 }
- 
-/* Extra small devices (phones, 600px and down) */
-@media only screen and (max-width: 400px) {
-	input, select {
-	    width: 120px;
-	}
+
+#Message-Container {
+  visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  z-index: 10;
 }
