@@ -33,7 +33,7 @@ function rand(max) {
   }
   
   function displayVictoryMess(moves) {
-    document.getElementById("moves").innerHTML = "You Moved " + moves + " Steps.";
+    document.getElementById("moves").innerHTML = "Você andou " + moves + " passos.";
     toggleVisablity("Message-Container");  
   }
   
